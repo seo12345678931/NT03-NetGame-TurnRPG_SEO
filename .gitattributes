@@ -1,0 +1,5 @@
+Assets/Firebase/Plugins/x86_64/*.bundle filter=lfs diff=lfs merge=lfs -text
+Assets/Firebase/Plugins/x86_64/*.so filter=lfs diff=lfs merge=lfs -text
+Assets/Firebase/Plugins/x86_64/*.dll filter=lfs diff=lfs merge=lfs -text
+Assets/Plugins/iOS/Firebase/*.a filter=lfs diff=lfs merge=lfs -text
+Assets/Plugins/tvOS/Firebase/*.a filter=lfs diff=lfs merge=lfs -text
