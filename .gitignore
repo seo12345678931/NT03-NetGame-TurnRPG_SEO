@@ -104,3 +104,10 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# 이 프로젝트는 공유하면 안되는 리소스인 외부에셋들이 있습니다. (External Assets, Sound)
+# 외부 에셋까지 필요하신 경우 이메일을 통해서 직접 연락 바랍니다.
+/Assets/04.External Assets/*
+/Assets/04.External Assets.meta
+/Assets/08.Sound/*
+/Assets/08.Sound.meta
