@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8cec16bd03996394a95f5534c852f2ff, type: 3}
+  m_Name: EventData_Story_MistyBridge_HiddenCache
+  m_EditorClassIdentifier: Assembly-CSharp::EventDataSO
+  eventId: story_misty_bridge_hidden_cache
+  category: 0
+  eventTitle: "\uD45C\uC2DD \uB4A4\uC758 \uC228\uACA8\uC9C4 \uD648"
+  eventDescription: "\uD45C\uC2DD \uB4A4\uC758 \uB3CC\uC744 \uBC00\uC790 \uC791\uC740
+    \uD648\uC774 \uC5F4\uB9BD\uB2C8\uB2E4. \uC548\uC5D0\uB294 \uC624\uB798\uB41C
+    \uC21C\uB840\uC790\uAC00 \uB0A8\uAE34 \uBE44\uC0C1\uAE08\uACFC \uC9E7\uC740 \uACBD\uACE0\uBB38\uC774
+    \uB4E4\uC5B4 \uC788\uC2B5\uB2C8\uB2E4."
+  backgroundImage: {fileID: 21300000, guid: c4f2a65fe8e95c64a9c77ed97af1e106, type: 3}
+  footprintWidth: 1
+  footprintHeight: 1
+  footprintOffset: {x: 0, y: 0}
+  choices:
+  - choiceText: "\uBE44\uC0C1\uAE08\uC744 \uCC59\uAE34\uB2E4"
+    resultText: "\uC624\uB798\uB41C \uB3D9\uC804\uC774\uC9C0\uB9CC \uC544\uC9C1 \uD1B5\uC6A9\uB420
+      \uB9CC\uD569\uB2C8\uB2E4. \uC774 \uC9E7\uC740 \uACBD\uACE0\uBB38\uC740 \"\uB0B4
+      \uB3C8 \uD6D4\uCCD0\uAC04 \uB188\uC740 \uC5B4\uCA4C\uAD6C\uC800\uCA4C\uAD6C...\"
+      \uC544\uBB34\uD2BC \uC2E0\uACBD\uC4F0\uC9C0 \uC54A\uC544\uB3C4 \uB420 \uB4EF\uD569\uB2C8\uB2E4.\n\n\uACE8\uB4DC
+      +24"
+    resultType: 7
+    value: 24
+    itemReward: {fileID: 0}
+    itemCount: 1
+    shopData: {fileID: 0}
+    eventBattleEnemies: []
+    eventBattleEnemyIds: []
+    battleSceneName: GameScene
+    battleReturnSceneName: Map
+    nextEventData: {fileID: 0}
+    nextRouteMode: 0
+    nextEventCandidates: []
+    showResultBeforeNextEvent: 0
+    closeEventAfterSelect: 0
+    returnToMapAfterSelect: 1

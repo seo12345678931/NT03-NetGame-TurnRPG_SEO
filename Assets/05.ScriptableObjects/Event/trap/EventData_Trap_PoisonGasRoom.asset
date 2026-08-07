@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8cec16bd03996394a95f5534c852f2ff, type: 3}
+  m_Name: EventData_Trap_PoisonGasRoom
+  m_EditorClassIdentifier: Assembly-CSharp::EventDataSO
+  eventId: trap_poison_gas_room
+  category: 0
+  eventTitle: "\uB3C5\uAC00\uC2A4\uAC00 \uCC28\uC624\uB974\uB294 \uBC29"
+  eventDescription: "'\uCF85!' '\uCE58\uC774\uC774\uC775-'\n\uD30C\uD2F0\uAC00 \uBC29
+    \uAC00\uC6B4\uB370\uC5D0 \uB4E4\uC5B4\uC11C\uC790 \uBB38\uC774 \uB2EB\uD788\uACE0,
+    \uBC14\uB2E5\uC758 \uD2C8\uC0C8\uC5D0\uC11C \uB179\uC0C9 \uC5F0\uAE30\uAC00 \uC62C\uB77C\uC635\uB2C8\uB2E4.\n\n\uC228\uC744
+    \uC544\uB07C\uBA70 \uBE60\uB974\uAC8C \uD0C8\uCD9C\uD560 \uC218 \uC788\uC744\uAE4C\uC694?"
+  backgroundImage: {fileID: 21300000, guid: fc5b3826d2229d743a3ef3846abe0b6b, type: 3}
+  footprintWidth: 1
+  footprintHeight: 1
+  footprintOffset: {x: 0, y: 0}
+  choices:
+  - choiceText: "\uBB38\uC744 \uAC15\uD558\uAC8C \uBC00\uC5B4 \uC5F0\uB2E4"
+    resultText: "\uBB38\uC744 \uAC15\uD558\uAC8C \uBBF8\uB294 \uB3D9\uC548 \uC774\uBBF8
+      \uB4E4\uC774\uB9C8\uC2E0 \uB3C5\uAC00\uC2A4\uB85C \uD30C\uD2F0\uC6D0\uC740
+      \uC228\uC774 \uD131 \uB9C9\uD788\uACE0 \uC228 \uC274\uB54C\uB9C8\uB2E4 \uBAA9\uC774
+      \uB530\uAC00\uC6B4 \uACE0\uD1B5\uC744 \uBC1B\uAC8C \uB418\uC5C8\uC2B5\uB2C8\uB2E4.\n\n\uD30C\uD2F0\uAC00
+      \uB3C5\uAC00\uC2A4\uB85C \uC778\uD574 \uD53C\uD574\uB97C \uC785\uC5C8\uC2B5\uB2C8\uB2E4. 
+      -12"
+    resultType: 4
+    value: 12
+    itemReward: {fileID: 0}
+    itemCount: 1
+    shopData: {fileID: 0}
+    eventBattleEnemies: []
+    eventBattleEnemyIds: []
+    bossData: {fileID: 0}
+    battleSceneName: GameScene
+    battleReturnSceneName: Map
+    nextEventData: {fileID: 0}
+    nextRouteMode: 0
+    nextEventCandidates: []
+    showResultBeforeNextEvent: 0
+    closeEventAfterSelect: 0
+    returnToMapAfterSelect: 1
+  - choiceText: "\uC218\uAC74\uC744 \uAC10\uC2F8 \uD1B5\uD48D\uAD6C\uB97C \uCC3E\uB294\uB2E4"
+    resultText: "\uC218\uAC74\uC73C\uB85C \uC785\uC744 \uB9C9\uACE0 \uD1B5\uD48D\uAD6C\uB97C
+      \uCC3E\uC544 \uC5F0\uAE30\uB97C \uBE7C\uB0C8\uC2B5\uB2C8\uB2E4. \uAC00\uC7A5
+      \uC55E\uC5D0 \uC788\uB358 \uD30C\uD2F0\uC6D0\uC740 \uBA3C\uC800 \uD0C8\uCD9C\uAD6C\uC5D0
+      \uC55E\uC11C \uCC3E\uB290\uB77C \uC57D\uAC04\uC758 \uB3C5\uAC00\uC2A4\uB97C
+      \uD761\uC785\uD588\uC2B5\uB2C8\uB2E4.\n\n\uCD5C\uC800 \uCCB4\uB825 \uB300\uC0C1
+      \uD53C\uD574 -6"
+    resultType: 6
+    value: 6
+    itemReward: {fileID: 0}
+    itemCount: 1
+    shopData: {fileID: 0}
+    eventBattleEnemies: []
+    eventBattleEnemyIds: []
+    bossData: {fileID: 0}
+    battleSceneName: GameScene
+    battleReturnSceneName: Map
+    nextEventData: {fileID: 0}
+    nextRouteMode: 0
+    nextEventCandidates: []
+    showResultBeforeNextEvent: 0
+    closeEventAfterSelect: 0
+    returnToMapAfterSelect: 1

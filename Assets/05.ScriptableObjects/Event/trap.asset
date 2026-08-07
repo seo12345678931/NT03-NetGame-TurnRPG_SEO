@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8cec16bd03996394a95f5534c852f2ff, type: 3}
+  m_Name: trap
+  m_EditorClassIdentifier: Assembly-CSharp::EventDataSO
+  eventId: 2
+  category: 2
+  eventTitle: "\uAC00\uC2DC \uD568\uC815"
+  eventDescription: "\uBC14\uB2E5\uC5D0\uC11C \uC774\uC0C1\uD55C \uAE08\uC18D\uC74C\uC774
+    \uB4E4\uB9B0\uB2E4.\n\uC774\uBBF8 \uD568\uC815\uC774 \uC791\uB3D9\uD558\uAE30
+    \uC2DC\uC791\uD588\uB2E4."
+  backgroundImage: {fileID: 0}
+  choices:
+  - choiceText: "\uBC29\uD328\uB85C \uB9C9\uB294\uB2E4"
+    resultText: "\uD30C\uD2F0\uB294 \uD53C\uD574\uB97C \uC904\uC600\uC9C0\uB9CC \uC644\uC804\uD788
+      \uD53C\uD558\uC9C0\uB294 \uBABB\uD588\uB2E4."
+    resultType: 2
+    value: 10
+    nextEventData: {fileID: 0}
+    showResultBeforeNextEvent: 1
+    closeEventAfterSelect: 1
+    returnToMapAfterSelect: 1
+  - choiceText: "\uBE60\uB974\uAC8C \uB3CC\uD30C\uD55C\uB2E4"
+    resultText: "\uD30C\uD2F0\uB294 \uAE09\uD788 \uB3CC\uD30C\uD588\uC9C0\uB9CC \uD070
+      \uD53C\uD574\uB97C \uC785\uC5C8\uB2E4."
+    resultType: 2
+    value: 20
+    nextEventData: {fileID: 0}
+    showResultBeforeNextEvent: 1
+    closeEventAfterSelect: 1
+    returnToMapAfterSelect: 1
+  - choiceText: "\uC870\uC2EC\uC2A4\uB7FD\uAC8C \uD574\uCCB4\uD55C\uB2E4"
+    resultText: "\uD30C\uD2F0\uB294 \uC870\uC2EC\uC2A4\uB7FD\uAC8C \uD568\uC815\uC744
+      \uD574\uCCB4\uD588\uB2E4."
+    resultType: 0
+    value: 0
+    nextEventData: {fileID: 0}
+    showResultBeforeNextEvent: 1
+    closeEventAfterSelect: 1
+    returnToMapAfterSelect: 1

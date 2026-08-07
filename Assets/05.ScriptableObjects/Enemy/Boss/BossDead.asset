@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7e28ff1a9e1d46c1a4f7f8fbd6d32590, type: 3}
+  m_Name: BossDead
+  m_EditorClassIdentifier: Assembly-CSharp::BossDataSO
+  bossId: boss_dead
+  bossName: BossDead
+  description: 
+  bossEnemies:
+  - {fileID: 11400000, guid: 99e04af44d2f4c9499d65b4564a8b6da, type: 2}
+  bossEnemyIds:
+  - boss_dead_enemy
+  battleSceneName: GameScene
+  battleReturnSceneName: Map
+  portraitSprite: {fileID: 0}
+  animatorController: {fileID: 9100000, guid: 246f6c83690a4ab4fa841e73aa3c94ad, type: 2}

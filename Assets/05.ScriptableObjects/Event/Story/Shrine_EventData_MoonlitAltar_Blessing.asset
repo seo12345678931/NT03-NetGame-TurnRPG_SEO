@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8cec16bd03996394a95f5534c852f2ff, type: 3}
+  m_Name: Shrine_EventData_MoonlitAltar_Blessing
+  m_EditorClassIdentifier: Assembly-CSharp::EventDataSO
+  eventId: shrine_moonlit_altar_blessing
+  category: 4
+  eventTitle: "\uB418\uB3CC\uC544\uC628 \uB9F9\uC138"
+  eventDescription: "\uC81C\uB2E8\uC758 \uBB38\uC7A5\uC774 \uC7A0\uC2DC \uC120\uBA85\uD574\uC9D1\uB2C8\uB2E4.
+    \uC624\uB798\uB41C \uC218\uD638\uC758 \uB9F9\uC138\uAC00 \uD30C\uD2F0\uC5D0\uAC8C
+    \uC62E\uACA8\uBD99\uB294 \uB4EF\uD569\uB2C8\uB2E4."
+  backgroundImage: {fileID: 21300000, guid: daea1bfe20765f44abb59bd74c578c4c, type: 3}
+  footprintWidth: 1
+  footprintHeight: 1
+  footprintOffset: {x: 0, y: 0}
+  choices:
+  - choiceText: "\uC218\uD638\uC758 \uBE5B\uC744 \uBC1B\uC544\uB4E4\uC778\uB2E4"
+    resultText: "\uB2EC\uBE5B\uC774 \uBCF4\uD638\uB9C9\uC744 \uC50C\uC6B4 \uB4EF\uC774
+      \uD53C\uBD80\uC5D0 \uC4F0\uBA70\uB4ED\uB2C8\uB2E4. \n\n\uD30C\uD2F0\uC758 \uBC29\uC5B4\uB825\uC774
+      \uC99D\uAC00\uD588\uC2B5\uB2C8\uB2E4. +1"
+    resultType: 10
+    value: 2
+    itemReward: {fileID: 0}
+    itemCount: 1
+    shopData: {fileID: 0}
+    eventBattleEnemies: []
+    eventBattleEnemyIds: []
+    bossData: {fileID: 0}
+    battleSceneName: GameScene
+    battleReturnSceneName: Map
+    nextEventData: {fileID: 0}
+    nextRouteMode: 0
+    nextEventCandidates: []
+    showResultBeforeNextEvent: 0
+    closeEventAfterSelect: 0
+    returnToMapAfterSelect: 1
+  - choiceText: "\uC0DD\uBA85\uC758 \uBE5B\uC744 \uBC1B\uC544\uB4E4\uC778\uB2E4"
+    resultText: "\uB2EC\uBE5B\uC774 \uC0C1\uCC98\uB97C \uBD09\uD569\uD558\uB4EF \uC2A4\uBA70\uB4ED\uB2C8\uB2E4.
+      \n\n\uD30C\uD2F0\uC758 \uCD5C\uB300 \uCCB4\uB825\uC774 \uC99D\uAC00\uD588\uC2B5\uB2C8\uB2E4.
+      +4"
+    resultType: 11
+    value: 4
+    itemReward: {fileID: 0}
+    itemCount: 1
+    shopData: {fileID: 0}
+    eventBattleEnemies: []
+    eventBattleEnemyIds: []
+    bossData: {fileID: 0}
+    battleSceneName: GameScene
+    battleReturnSceneName: Map
+    nextEventData: {fileID: 0}
+    nextRouteMode: 0
+    nextEventCandidates: []
+    showResultBeforeNextEvent: 0
+    closeEventAfterSelect: 0
+    returnToMapAfterSelect: 1

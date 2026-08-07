@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff94e29379086594e834cd0a523992ab, type: 3}
+  m_Name: RewardData_GetHighPotion
+  m_EditorClassIdentifier: Assembly-CSharp::RewardDataSO
+  rewardId: reward_get_high_potion
+  rewardName: "\uACE0\uAE09 \uD3EC\uC158"
+  description: "\uACE0\uAE09 \uD3EC\uC158\uC744 1\uAC1C \uD68D\uB4DD\uD569\uB2C8\uB2E4.\n\n\uCCB4\uB825
+    50 \uD68C\uBCF5\uD569\uB2C8\uB2E4."
+  iconSprite: {fileID: 21300000, guid: c8a236ae70e5a4492af2da6f5aba2c23, type: 3}
+  rewardType: 6
+  targetType: 0
+  value: 0
+  targetRole: 0
+  targetSkill: {fileID: 0}
+  itemReward: {fileID: 11400000, guid: 828fadccb50fb0e4aad6fb1ffcd08ae5, type: 2}
+  itemCount: 1

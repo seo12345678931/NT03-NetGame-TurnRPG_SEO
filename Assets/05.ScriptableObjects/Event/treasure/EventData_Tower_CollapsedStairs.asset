@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8cec16bd03996394a95f5534c852f2ff, type: 3}
+  m_Name: EventData_Tower_CollapsedStairs
+  m_EditorClassIdentifier: Assembly-CSharp::EventDataSO
+  eventId: battle_tower_collapsed_stairs
+  category: 6
+  eventTitle: "\uBB34\uB108\uC9C0\uB294 \uACC4\uB2E8"
+  eventDescription: "\uD0D1\uC758 \uACC4\uB2E8\uC774 \uD55C \uBC88 \uC6B8\uB9AC\uB354\uB2C8
+    \uAC11\uC790\uAE30 \uBB34\uB108\uC9D1\uB2C8\uB2E4. \uBE60\uB974\uAC8C \uB6F0\uC5B4\uB0B4\uB9AC\uBA74
+    \uD53C\uD574\uB97C \uC904\uC77C \uC218 \uC788\uC744 \uAC83 \uAC19\uC2B5\uB2C8\uB2E4."
+  backgroundImage: {fileID: 6304826840174917774, guid: 0bec49e33bd4f46eca16fc4ef044e39a, type: 3}
+  footprintWidth: 1
+  footprintHeight: 1
+  footprintOffset: {x: 0, y: 0}
+  choices:
+  - choiceText: "\uBE60\uB974\uAC8C \uC544\uB798\uB85C \uD53C\uD55C\uB2E4"
+    resultText: "\uD30C\uD2F0\uAC00 \uBB34\uB108\uC9C0\uB294 \uB3CC\uC744 \uD53C\uD574
+      \uB6F0\uC5B4\uB0B4\uB9BD\uB2C8\uB2E4. \uC77C\uBD80 \uBB34\uB108\uC9C4 \uC794\uD574\uC5D0
+      \uBD80\uB52B\uD600 \uB2E4\uCE58\uAE34 \uD588\uC9C0\uB9CC \uADF8\uB807\uAC8C
+      \uCE58\uBA85\uC801\uC778 \uBD80\uC0C1\uC774 \uC544\uB2C8\uB77C\uC11C \uD070
+      \uC704\uAE30\uB294 \uB118\uACBC\uC2B5\uB2C8\uB2E4. \n\n\uD30C\uD2F0\uAC00 \uC77C\uBD80
+      \uC794\uD574\uB85C \uC778\uD574 \uD53C\uD574\uB97C \uC785\uC5C8\uC2B5\uB2C8\uB2E4. 
+      -6"
+    resultType: 4
+    value: 6
+    itemReward: {fileID: 0}
+    itemCount: 1
+    shopData: {fileID: 0}
+    eventBattleEnemies: []
+    eventBattleEnemyIds: []
+    bossData: {fileID: 0}
+    battleSceneName: GameScene
+    battleReturnSceneName: Map
+    nextEventData: {fileID: 0}
+    nextRouteMode: 0
+    nextEventCandidates: []
+    showResultBeforeNextEvent: 0
+    closeEventAfterSelect: 0
+    returnToMapAfterSelect: 1
+  - choiceText: "\uD798\uC73C\uB85C \uBC84\uD2F4\uB2E4"
+    resultText: "\uD30C\uD2F0\uAC00 \uC11C\uB85C\uB97C \uBD99\uC7A1\uACE0 \uBB34\uB108\uC9C0\uB294
+      \uACC4\uB2E8\uC744 \uBC84\uD168\uB0C8\uC2B5\uB2C8\uB2E4. \uAC15\uD589\uAD70\uC73C\uB85C
+      \uC18D\uB3C4\uAC00 \uC870\uAE08 \uB298\uC5C8\uC2B5\uB2C8\uB2E4. \n\n\uC18D\uB3C4
+      +1"
+    resultType: 12
+    value: 1
+    itemReward: {fileID: 0}
+    itemCount: 1
+    shopData: {fileID: 0}
+    eventBattleEnemies: []
+    eventBattleEnemyIds: []
+    bossData: {fileID: 0}
+    battleSceneName: GameScene
+    battleReturnSceneName: Map
+    nextEventData: {fileID: 0}
+    nextRouteMode: 0
+    nextEventCandidates: []
+    showResultBeforeNextEvent: 0
+    closeEventAfterSelect: 0
+    returnToMapAfterSelect: 1

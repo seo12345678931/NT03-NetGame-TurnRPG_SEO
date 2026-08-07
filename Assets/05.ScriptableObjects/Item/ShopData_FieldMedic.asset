@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6730ce4fdd1d5c24194b0484f617dab0, type: 3}
+  m_Name: ShopData_FieldMedic
+  m_EditorClassIdentifier: Assembly-CSharp::ShopDataSO
+  shopId: shop_field_medic
+  shopName: "\uC804\uC7A5 \uC758\uB8CC\uC0C1"
+  description: "\uD68C\uBCF5\uACFC \uC0DD\uC874\uC5D0 \uD544\uC694\uD55C \uC18C\uBAA8\uD488\uC744 \uC8FC\uB85C \uD310\uB9E4\uD558\uB294 \uC0C1\uC810."
+  shopItems:
+  - {fileID: 11400000, guid: 58cad3758260c45448c47ad50ebbd3c9, type: 2}
+  - {fileID: 11400000, guid: d001e7c189604d698b58a0f98299b201, type: 2}
+  - {fileID: 11400000, guid: d005c65e71ac444eb4e2e1bf2e504205, type: 2}
+  - {fileID: 11400000, guid: d004fb67a0b946798a771d5cc6ed6204, type: 2}
+  - {fileID: 11400000, guid: dcdc9c2e3b674887853fbeae51d0a0f0, type: 2}
+  - {fileID: 11400000, guid: 43149ec2bf934bf6a629d1d87f833935, type: 2}
+  - {fileID: 11400000, guid: 94a62795b2e7467e9fc89514baa75d22, type: 2}

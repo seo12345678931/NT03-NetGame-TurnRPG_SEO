@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8cec16bd03996394a95f5534c852f2ff, type: 3}
+  m_Name: EventData_Tower_SupplyCache
+  m_EditorClassIdentifier: Assembly-CSharp::EventDataSO
+  eventId: battle_tower_supply_cache
+  category: 6
+  eventTitle: "\uD0D1\uC758 \uBCF4\uAE09 \uC0C1\uC790"
+  eventDescription: "\uBA3C\uC9C0 \uC313\uC778 \uCE35\uACC4 \uB05D\uC5D0 \uB099\uC778\uC774
+    \uBC18\uCBE4 \uAE68\uC9C4 \uBCF4\uAE09 \uC0C1\uC790\uAC00 \uBCF4\uC785\uB2C8\uB2E4.
+    \uC624\uB798\uB41C \uB3D9\uC804\uACFC \uC57D\uD488\uC774 \uC870\uAE08 \uB0A8\uC544
+    \uC788\uC2B5\uB2C8\uB2E4."
+  backgroundImage: {fileID: 6304826840174917774, guid: 0bec49e33bd4f46eca16fc4ef044e39a, type: 3}
+  footprintWidth: 1
+  footprintHeight: 1
+  footprintOffset: {x: 0, y: 0}
+  choices:
+  - choiceText: "\uBCF4\uAE09\uD488\uC744 \uAC00\uC838\uAC04\uB2E4"
+    resultText: "\uD30C\uD2F0\uAC00 \uC0C1\uC790\uC5D0\uC11C \uC4F8\uB9CC\uD55C \uBB3C\uAC74\uC744
+      \uAC74\uC838\uB0C8\uC2B5\uB2C8\uB2E4. \n\n\uACE8\uB4DC +25"
+    resultType: 7
+    value: 25
+    itemReward: {fileID: 0}
+    itemCount: 1
+    shopData: {fileID: 0}
+    eventBattleEnemies: []
+    eventBattleEnemyIds: []
+    bossData: {fileID: 0}
+    battleSceneName: GameScene
+    battleReturnSceneName: Map
+    nextEventData: {fileID: 0}
+    nextRouteMode: 0
+    nextEventCandidates: []
+    showResultBeforeNextEvent: 0
+    closeEventAfterSelect: 0
+    returnToMapAfterSelect: 1
+  - choiceText: "\uD568\uC815\uC77C \uC218 \uC788\uC73C\uB2C8 \uB450\uACE0 \uAC04\uB2E4"
+    resultText: "\uC0C1\uC790\uB97C \uAC74\uB4DC\uB9AC\uC9C0 \uC54A\uACE0 \uD0D1\uC744
+      \uBE60\uC838\uB098\uC635\uB2C8\uB2E4."
+    resultType: 0
+    value: 0
+    itemReward: {fileID: 0}
+    itemCount: 1
+    shopData: {fileID: 0}
+    eventBattleEnemies: []
+    eventBattleEnemyIds: []
+    bossData: {fileID: 0}
+    battleSceneName: GameScene
+    battleReturnSceneName: Map
+    nextEventData: {fileID: 0}
+    nextRouteMode: 0
+    nextEventCandidates: []
+    showResultBeforeNextEvent: 0
+    closeEventAfterSelect: 0
+    returnToMapAfterSelect: 1

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7c27697ac13ec9438a4e16632a77ebe, type: 3}
+  m_Name: Skeleton_Skill01
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyActionDataSO
+  actionId: 
+  actionName: "\uAC80 \uD6C4\uB9AC\uAE30"
+  description: 
+  intentType: 0
+  intentIcon: {fileID: 556139592, guid: 03c64edd239db49cea638f8d6d484285, type: 3}
+  targetType: 0
+  power: 1.2
+  weight: 1
+  statusType: 0
+  statusDuration: 0
+  statusValue: 0

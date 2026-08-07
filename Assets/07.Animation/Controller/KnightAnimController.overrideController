@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: KnightAnimController
+  m_Controller: {fileID: 9100000, guid: 1591c0c65d92ea1499a2c502fff6884d, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 17fc46d5cff26ca4da3a084aaed993ec, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 4d34db8d75646074caf9903002d87cd2, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 584e8f244be32a44381069efb5edceb3, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 34c70fd132bd8b045b9b5f6230960539, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 9cdeffbe4685b34468da3ca070b116eb, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 32f7747af6047954c89f2ca7764c85fa, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 2660809a149f96c4a8e9f76c53532cd6, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 036e1fdc9a26bb147a805014da2e19b4, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 5ee260f7fe51071459a0a72a079edf11, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 07d4b9833094c384891977793fcd7f7e, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: b9f6a34fb3ea4414a8d3d0f7e74468e9, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 142d0beedb9bc6f498dc7dde49852314, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: c9ee40d24d28ada489f8d97bf10dc79e, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 26a5c02e60fe7504caf10599c5c5da6a, type: 2}

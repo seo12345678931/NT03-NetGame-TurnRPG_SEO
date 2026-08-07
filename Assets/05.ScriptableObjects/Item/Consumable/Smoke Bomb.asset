@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8d8472465d6e924da204cf92ce813a9, type: 3}
+  m_Name: Smoke Bomb
+  m_EditorClassIdentifier: Assembly-CSharp::ItemDataSO
+  itemId: consumable_smoke_bomb
+  itemName: "\uC720\uB3C5\uAC00\uC2A4 \uC5F0\uB9C9\uAD6C"
+  description: "\uC801 \uD558\uB098\uC5D0\uAC8C 12 \uD53C\uD574\uB97C \uC90D\uB2C8\uB2E4."
+  iconSprite: {fileID: 21300000, guid: d8e15d575ee4b4b33b836bb498a27239, type: 3}
+  itemType: 0
+  targetType: 4
+  effectType: 2
+  baseValue: 12
+  effectPrefab: {fileID: 77916417306583816, guid: 619e01ea643654df4b0ee9694191ec5d, type: 3}
+  effectDuration: 2
+  canStack: 1
+  maxStack: 20
+  canUpgrade: 0
+  maxUpgradeLevel: 5
+  valuePerUpgrade: 1
+  canUseInEvent: 0
+  canUseInBattle: 1
+  consumeOnUse: 1

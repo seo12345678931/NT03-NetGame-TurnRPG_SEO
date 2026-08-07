@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8cec16bd03996394a95f5534c852f2ff, type: 3}
+  m_Name: EventData_Story_AbandonedCart_Box
+  m_EditorClassIdentifier: Assembly-CSharp::EventDataSO
+  eventId: story_abandoned_cart_box
+  category: 0
+  eventTitle: "\uC7A0\uAE34 \uC0C1\uC790"
+  eventDescription: "\uB9C8\uCC28 \uC548\uCABD\uC5D0\uC11C \uC790\uBB3C\uC1E0\uC5D0
+    \uC7A0\uAE34 \uBB35\uC9C1\uD55C \uC0C1\uC790\uAC00 \uBCF4\uC785\uB2C8\uB2E4.
+    \uC774 \uC790\uBB3C\uC1E0\uB294 \uC6CC\uB099 \uB179\uC2AC\uC5B4\uC11C \uD798
+    \uC4F0\uAC70\uB098 \uB3C4\uAD6C\uB85C \uAC04\uB2E8\uD558\uAC8C \uD480 \uC218
+    \uC788\uC744\uAC81\uB2C8\uB2E4.\n\n\uC5B4\uB5BB\uAC8C \uD558\uC2DC\uACA0\uC2B5\uB2C8\uAE4C?"
+  backgroundImage: {fileID: 21300000, guid: 98c56555ce3ad8841b4e20d23b3f980a, type: 3}
+  choices:
+  - choiceText: "\uD798\uC73C\uB85C \uBD80\uC21C\uB2E4"
+    resultText: "\uD30C\uD2F0\uC6D0\uC740 \uC0C1\uC790\uB97C \uD798\uAECF \uBD80\uC218\uB294\uB370
+      \uC131\uACF5\uD588\uC73C\uB098, \uADF8 \uACFC\uC815\uC5D0\uC11C \uD30C\uD3B8\uC774
+      \uBAA8\uC870\uB9AC \uD280\uC5B4 \uBC15\uD614\uC2B5\uB2C8\uB2E4. \uADF8\uB798\uB3C4
+      \uC5B4\uCC0C\uC800\uC9C0\uD574\uC11C \uBCF4\uAE09\uD488\uC744 \uC5BB\uC5C8\uC9C0\uB9CC
+      \uC628\uBAB8\uC5D0 \uBC15\uD78C \uD30C\uD3B8\uC73C\uB85C \uC5EC\uC804\uD788
+      \uACE0\uD1B5\uC2A4\uB7FD\uB124\uC694.\n\n\uD30C\uD2F0\uAC00 \uC0C1\uC790 \uD30C\uD3B8\uC73C\uB85C
+      \uC778\uD574 \uD53C\uD574\uB97C \uC785\uC5C8\uC2B5\uB2C8\uB2E4.  -4"
+    resultType: 4
+    value: 4
+    itemReward: {fileID: 0}
+    itemCount: 1
+    nextEventData: {fileID: 11400000, guid: caf311fe7608cb14f9872d8dd4037959, type: 2}
+    showResultBeforeNextEvent: 1
+    closeEventAfterSelect: 0
+    returnToMapAfterSelect: 0
+  - choiceText: "\uC870\uC2EC\uC2A4\uB7FD\uAC8C \uC5F0\uB2E4"
+    resultText: "\uD30C\uD2F0\uC6D0\uC740 \uC8FC\uBA38\uB2C8\uC5D0 \uC788\uB358 \uD540\uC73C\uB85C
+      \uC870\uC2EC\uC2A4\uB7FD\uAC8C \uC790\uBB3C\uC1E0\uB97C \uB544\uC2B5\uB2C8\uB2E4.
+      \uC774 \uC0C1\uC790 \uC548\uC5D0\uB294 \uC624\uB798\uB41C \uC7A5\uBE44\uAC00
+      \uB4E4\uC5B4\uC788\uB124\uC694."
+    resultType: 0
+    value: 0
+    itemReward: {fileID: 0}
+    itemCount: 1
+    nextEventData: {fileID: 11400000, guid: caf311fe7608cb14f9872d8dd4037959, type: 2}
+    showResultBeforeNextEvent: 1
+    closeEventAfterSelect: 0
+    returnToMapAfterSelect: 0
+  - choiceText: "\uADF8\uB0E5 \uB454\uB2E4"
+    resultText: "\uADF8\uB0E5 \uC0C1\uC790\uB97C \uAC74\uB4DC\uB9AC\uC9C0 \uC54A\uACE0
+      \uB9C8\uCC28\uB97C \uB5A0\uB0AC\uC2B5\uB2C8\uB2E4."
+    resultType: 0
+    value: 0
+    itemReward: {fileID: 0}
+    itemCount: 1
+    nextEventData: {fileID: 0}
+    showResultBeforeNextEvent: 0
+    closeEventAfterSelect: 0
+    returnToMapAfterSelect: 1

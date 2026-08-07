@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e198dc81e9c41f48afd10aa45766e7a, type: 3}
+  m_Name: Orcrider
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyDataSO
+  enemyId: 
+  enemyName: "\uC624\uD06C \uAE30\uBCD1"
+  description: 
+  enemyType: 0
+  portraitSprite: {fileID: -2055637703, guid: 85f993d0fad694820b613d3932cf82ea, type: 3}
+  battleIdleSprite: {fileID: 0}
+  battleAttackSprite: {fileID: 0}
+  battleHitSprite: {fileID: 0}
+  enemyIconSprite: {fileID: 21300000, guid: 66229f84aaaa9ce4b917006deb3c84dd, type: 3}
+  maxHp: 60
+  attackPower: 30
+  defensePower: 8
+  speed: 20
+  rewardPool: {fileID: 0}
+  goldDropAmount: 60
+  actions:
+  - {fileID: 11400000, guid: c212f624f5dbca242aa8eef4d674dfd8, type: 2}
+  - {fileID: 11400000, guid: e048964688241af4c8b51d01dc73c8e9, type: 2}

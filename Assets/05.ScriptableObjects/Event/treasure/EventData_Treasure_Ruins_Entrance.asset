@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8cec16bd03996394a95f5534c852f2ff, type: 3}
+  m_Name: EventData_Treasure_Ruins_Entrance
+  m_EditorClassIdentifier: Assembly-CSharp::EventDataSO
+  eventId: treasure_ruins_entrance
+  category: 3
+  eventTitle: "\uAC08\uB77C\uC9C4 \uD1B5\uB85C"
+  eventDescription: "\uC720\uC801 \uC548\uCABD\uAE4C\uC9C0 \uB4E4\uC5B4\uC11C\uC790
+    \uC138 \uAC08\uB798 \uD1B5\uB85C\uAC00 \uBCF4\uC785\uB2C8\uB2E4. \uAC01 \uD1B5\uB85C\uC5D0\uC11C\uB294
+    \uBE68\uAC15, \uD30C\uB791, \uD770\uC0C9\uC758 \uC5F0\uAE30\uAC00 \uD478\uB974\uBA70
+    \uC5B4\uB290 \uACF3\uC774 \uAC00\uC7A5 \uC548\uC804\uD574\uBCF4\uC774\uB294 \uC9C0
+    \uACE0\uBBFC\uC5D0 \uB193\uC5EC\uC788\uC2B5\uB2C8\uB2E4.\n\n\uC5B4\uB290 \uACF3\uC73C\uB85C
+    \uD5A5\uD558\uC2DC\uACA0\uC2B5\uB2C8\uAE4C? "
+  backgroundImage: {fileID: 21300000, guid: 5f57f9272c6920f48a8e12b321915d0c, type: 3}
+  footprintWidth: 1
+  footprintHeight: 1
+  footprintOffset: {x: 0, y: 0}
+  choices:
+  - choiceText: "\uBE68\uAC04\uC0C9 \uC548\uAC1C\uB85C \uD5A5\uD55C\uB2E4"
+    resultText: "\uC880 \uBD88\uAE38\uD574\uBCF4\uC774\uC9C0\uB9CC \uD655\uC2E4\uD55C
+      \uC804\uB9AC\uD488\uC774 \uC788\uC5B4\uBCF4\uC774\uB294 \uBE68\uAC04\uC0C9
+      \uC548\uAC1C\uAC00 \uB080 \uD1B5\uB85C\uB85C \uD5A5\uD588\uC2B5\uB2C8\uB2E4.
+      \uC785\uAD6C\uC5D0 \uB3C4\uB2EC\uD558\uC790 \uAC70\uAE30\uC5D0\uC11C\uB294
+      \uC1E0 \uB0C4\uC0C8\uC640 \uBA3C\uC9C0\uAC00 \uC11E\uC5B4\uC788\uC5B4 \uBB34\uAE30\uACE0\uC784\uC744
+      \uD655\uC2E0\uD588\uC2B5\uB2C8\uB2E4."
+    resultType: 0
+    value: 0
+    itemReward: {fileID: 0}
+    itemCount: 1
+    shopData: {fileID: 0}
+    eventBattleEnemies: []
+    eventBattleEnemyIds: []
+    bossData: {fileID: 0}
+    battleSceneName: GameScene
+    battleReturnSceneName: Map
+    nextEventData: {fileID: 11400000, guid: bd4675f97a4718e478b9d8c94edb5274, type: 2}
+    nextRouteMode: 0
+    nextEventCandidates: []
+    showResultBeforeNextEvent: 1
+    closeEventAfterSelect: 0
+    returnToMapAfterSelect: 0
+  - choiceText: "\uD30C\uB780\uC0C9 \uC548\uAC1C\uB85C \uD5A5\uD55C\uB2E4"
+    resultText: "\uBB54\uAC00 \uC548\uC804\uD574\uBCF4\uC774\uB294 \uD30C\uB780\uC0C9
+      \uC548\uAC1C\uAC00 \uB080 \uD1B5\uB85C\uB85C \uD5A5\uD588\uC2B5\uB2C8\uB2E4.
+      \uAC70\uAE30\uC5D0\uB294 \uD76C\uBBF8\uD55C \uC57D\uCD08 \uB0C4\uC0C8\uAC00
+      \uB098 \uCE58\uC720\uC2E4\uC778 \uAC83\uC73C\uB85C \uD655\uC778\uD588\uC2B5\uB2C8\uB2E4."
+    resultType: 0
+    value: 0
+    itemReward: {fileID: 0}
+    itemCount: 1
+    shopData: {fileID: 0}
+    eventBattleEnemies: []
+    eventBattleEnemyIds: []
+    bossData: {fileID: 0}
+    battleSceneName: GameScene
+    battleReturnSceneName: Map
+    nextEventData: {fileID: 11400000, guid: 892ef299583de774592bcd56192dd895, type: 2}
+    nextRouteMode: 0
+    nextEventCandidates: []
+    showResultBeforeNextEvent: 1
+    closeEventAfterSelect: 0
+    returnToMapAfterSelect: 0
+  - choiceText: "\uD770\uC0C9 \uC548\uAC1C\uB85C \uD5A5\uD55C\uB2E4"
+    resultText: "\uBB54\uAC00 \uD2B9\uBCC4\uD55C \uC720\uBB3C\uC774 \uC788\uC744
+      \uAC83 \uAC19\uC740 \uD770\uC0C9 \uC548\uAC1C\uAC00 \uB080 \uD1B5\uB85C\uB85C
+      \uD5A5\uD588\uC2B5\uB2C8\uB2E4. \uC785\uAD6C\uC5D0 \uB4E4\uC5B4\uC11C\uC790
+      \uC660 \uBC29\uC548\uC5D0\uB294 \uAC80\uC740 \uB3CC\uC0C1 \uD558\uB098\uAC00
+      \uB193\uC5EC\uC838\uC788\uB124\uC694. "
+    resultType: 0
+    value: 0
+    itemReward: {fileID: 0}
+    itemCount: 1
+    shopData: {fileID: 0}
+    eventBattleEnemies: []
+    eventBattleEnemyIds: []
+    bossData: {fileID: 0}
+    battleSceneName: GameScene
+    battleReturnSceneName: Map
+    nextEventData: {fileID: 11400000, guid: 9f56acca003765f4facdd1187942e655, type: 2}
+    nextRouteMode: 0
+    nextEventCandidates: []
+    showResultBeforeNextEvent: 1
+    closeEventAfterSelect: 0
+    returnToMapAfterSelect: 0

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1954dc1fb8bb85469c99e64a49fd5f9, type: 3}
+  m_Name: Knight
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterDataSO
+  characterId: 1
+  characterName: "\uAC15\uCCA0 \uAE30\uC0AC\uB2E8\uC6D0"
+  description: "\uC5ED\uD560: \uD0F1\uCEE4\n\uAC15\uC778\uD55C \uCCB4\uB825\uACFC
+    \uD2BC\uD2BC\uD55C \uBC29\uC5B4\uAD6C, \uC798 \uB2E8\uB828\uB41C \uAC80\uC744
+    \uBB34\uC7A5\uD558\uACE0 \uC788\uC5B4 \uC804\uBC29\uC758 \uC801 \uACF5\uC0C8\uB85C\uBD80\uD130
+    \uB9C9\uC544\uB0BC \uC218 \uC788\uC2B5\uB2C8\uB2E4.  "
+  role: 0
+  portraitSprite: {fileID: -838456031, guid: 5deeec5a9c8e34ac6b15f1534ccd1aad, type: 3}
+  battleIdleSprite: {fileID: 0}
+  battleAttackSprite: {fileID: 0}
+  battleHitSprite: {fileID: 0}
+  characterIconSprite: {fileID: 21300000, guid: 2e683f3fa1d9f6c459c6bb899eb42ef3, type: 3}
+  maxHp: 120
+  attackPower: 9
+  defensePower: 8
+  speed: 8
+  basicAttackPower: 10
+  guardValue: 5
+  skills:
+  - {fileID: 11400000, guid: 5525a6f44d6f74f4cb8ff5f287712bf9, type: 2}
+  - {fileID: 11400000, guid: b438fe7ea16375a43b743e5ac1d750d2, type: 2}

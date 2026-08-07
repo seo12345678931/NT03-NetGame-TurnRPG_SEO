@@ -1,0 +1,111 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7442926066943492844
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3321472230820546625}
+  - component: {fileID: 5959922272336786402}
+  m_Layer: 0
+  m_Name: TurnManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3321472230820546625
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7442926066943492844}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1.78905, y: -1.57248, z: 2.46007}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5959922272336786402
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7442926066943492844}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 912ac28a9c2976a40943a17d8979ad20, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BattleManager
+  state: 0
+  actionPanel: {fileID: 0}
+  battleStatusText: {fileID: 0}
+  selectingActionText: "\uD589\uB3D9 \uC120\uD0DD \uC911..."
+  waitingActionText: "\uD589\uB3D9 \uC120\uD0DD \uB300\uAE30 \uC911..."
+  inventoryPanel: {fileID: 0}
+  endingSceneName: EndingScene
+  allUnits: []
+  action_inventoryChangeButtons: {fileID: 0}
+  teamLosesPanel: {fileID: 0}
+  itemHealEffectPrefab: {fileID: 7740295482271236595, guid: f974cb1ec2580774499bd6b9315d1de9, type: 3}
+  itemHealEffectDuration: 1
+  actionVCam: {fileID: 0}
+  dashDuration: 1.6
+  dashOffset: 1
+  basicAttackWeight: 1
+  delayBeforeSkill: 0.3
+  delayAfterSkill: 0.5
+  waitForAnimationImpactEvent: 1
+  animationImpactFallbackDelay: 1.6
+  delayAfterHit: 1
+  delayBeforeReturn: 0.2
+  enemyThinkDelay: 1
+  damageTextSettings:
+    font: {fileID: 0}
+    offset: {x: 0, y: 1.2, z: 0}
+    floatOffset: {x: 0, y: 0.8, z: 0}
+    fontSize: 4
+    lifetime: 0.8
+    color: {r: 1, g: 0.2, b: 0.1, a: 1}
+    sortingLayerName: Player
+    sortingOrder: 500
+  enemyIntentOffset: {x: 0, y: 0.5, z: 0}
+  enemyIntentYOffset: 0
+  enemyIntentIconScale: 0.35
+  enemyIntentDamageTextOffset: {x: 0, y: 0.45, z: 0}
+  enemyIntentFont: {fileID: 0}
+  enemyIntentDamageFontSize: 2
+  enemyIntentDamageTextColor: {r: 1, g: 1, b: 1, a: 1}
+  enemyAttackIntentTextColor: {r: 1, g: 0, b: 0, a: 1}
+  enemyDefendIntentTextColor: {r: 0, g: 0, b: 1, a: 1}
+  enemyIntentSortingLayerName: Player
+  enemyIntentSortingOrder: 600
+  enemyIntentPrefab: {fileID: 0}
+  enemyAttackIntentIcon: {fileID: 0}
+  enemyDefendIntentIcon: {fileID: 0}
+  enemyBuffIntentIcon: {fileID: 0}
+  enemyDebuffIntentIcon: {fileID: 0}
+  targetHoverOutlineColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  targetHoverOutlineThickness: 0.05
+  OnBattleWin:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: RewardUIPanel, Assembly-CSharp
+        m_MethodName: OpenRewardPanel
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2

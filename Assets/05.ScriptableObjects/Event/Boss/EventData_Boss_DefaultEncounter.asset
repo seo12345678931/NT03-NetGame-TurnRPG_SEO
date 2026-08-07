@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8cec16bd03996394a95f5534c852f2ff, type: 3}
+  m_Name: EventData_Boss_DefaultEncounter
+  m_EditorClassIdentifier: Assembly-CSharp::EventDataSO
+  eventId: boss_default_encounter
+  category: 7
+  eventTitle: "\uAC70\uB300\uD55C \uC131\uCC44"
+  eventDescription: "\uC774 \uAC70\uB300\uD55C \uC131\uCC44\uB294 \uD55C \uBA85\uC758
+    \uC5C4\uCCAD\uB09C \uAE30\uC6B4\uC774 \uAE30\uCC99\uC774 \uC55E\uC744 \uAC00\uB85C\uB9C9\uC2B5\uB2C8\uB2E4.
+    \uC774 \uACF3\uC744 \uC9C0\uB098\uB824\uBA74 \uBCF4\uC2A4\uC640 \uB9C8\uC8FC\uD574\uC57C
+    \uD569\uB2C8\uB2E4.\n\n<color=#d74343>\u203B \uC774\uBC88 \uC804\uD22C\uB294
+    \uCD5C\uC885\uC804\uC774\uBA70, \uD55C \uBC88 \uC9C4\uC785\uD558\uB294 \uC21C\uAC04
+    \uB2E4\uC2DC\uB294 \uB3CC\uC544\uC62C \uC218 \uC5C6\uC2B5\uB2C8\uB2E4. \uC774\uB300\uB85C
+    \uC9C4\uD589\uD558\uC2DC\uACA0\uC2B5\uB2C8\uAE4C? \u203B </color> "
+  backgroundImage: {fileID: 21300000, guid: cd7debde06561b443875ab4ec3d3b9e7, type: 3}
+  footprintWidth: 1
+  footprintHeight: 1
+  footprintOffset: {x: 0, y: 0}
+  choices:
+  - choiceText: "\uBCF4\uC2A4\uC640 \uB9C8\uC8FC\uD55C\uB2E4"
+    resultText: "\uD30C\uD2F0\uAC00 \uC804\uC5F4\uC744 \uAC00\uB2E4\uB4EC\uACE0 \uBCF4\uC2A4\uC804\uC744
+      \uC2DC\uC791\uD569\uB2C8\uB2E4."
+    resultType: 30
+    value: 0
+    itemReward: {fileID: 0}
+    itemCount: 1
+    shopData: {fileID: 0}
+    eventBattleEnemies:
+    - {fileID: 11400000, guid: 4189393598f4f1e4398f72681076a94b, type: 2}
+    - {fileID: 11400000, guid: fcd00d7ed674be041ab9ecf5f8d68362, type: 2}
+    eventBattleEnemyIds: []
+    bossData: {fileID: 11400000, guid: dabb7154a6ead4a4aab5586c9b439f4c, type: 2}
+    battleSceneName: GameScene
+    battleReturnSceneName: EndingScene
+    nextEventData: {fileID: 0}
+    nextRouteMode: 0
+    nextEventCandidates: []
+    showResultBeforeNextEvent: 1
+    closeEventAfterSelect: 1
+    returnToMapAfterSelect: 1
+  - choiceText: "\uC7A0\uC2DC \uBB3C\uB7EC\uB09C\uB2E4"
+    resultText: "\uD30C\uD2F0\uB294 \uC544\uC9C1 \uB54C\uAC00 \uC544\uB2C8\uB77C\uACE0
+      \uD310\uB2E8\uD574 \uBCF4\uC2A4\uC758 \uAE30\uCC99\uC5D0\uC11C \uD55C \uAC78\uC74C
+      \uBB3C\uB7EC\uB0A9\uB2C8\uB2E4."
+    resultType: 0
+    value: 0
+    itemReward: {fileID: 0}
+    itemCount: 1
+    shopData: {fileID: 0}
+    eventBattleEnemies: []
+    eventBattleEnemyIds: []
+    bossData: {fileID: 0}
+    battleSceneName: GameScene
+    battleReturnSceneName: Map
+    nextEventData: {fileID: 0}
+    nextRouteMode: 0
+    nextEventCandidates: []
+    showResultBeforeNextEvent: 0
+    closeEventAfterSelect: 0
+    returnToMapAfterSelect: 1

@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7c27697ac13ec9438a4e16632a77ebe, type: 3}
+  m_Name: EnemyAction_ArmoredOrc_StunningBlow
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyActionDataSO
+  actionId: armored_orc_stunning_blow
+  actionName: "\uC555\uB3C4\uC801 \uD0C0\uACA9"
+  description: "\uC911\uAC11\uC744 \uC55E\uC138\uC6CC \uB300\uC0C1\uC744 \uB0B4\uB9AC\uCCD0
+    \uAE30\uC808\uC744 \uBD80\uC5EC\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
+  intentType: 3
+  intentIcon: {fileID: 0}
+  targetType: 0
+  isRangedAction: 0
+  effectType: 0
+  power: 1.2
+  effectPrefab: {fileID: 0}
+  effectDuration: 2
+  weight: 1
+  summonPool: []
+  summonCount: 0
+  chargeTurns: 1
+  chargedAction: {fileID: 0}
+  statusType: 2
+  statusDuration: 1
+  statusValue: 0

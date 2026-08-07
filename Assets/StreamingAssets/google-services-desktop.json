@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1098397727486",
+    "project_id": "turnrpg",
+    "storage_bucket": "turnrpg.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1098397727486:android:3e43420a3958d31f4643af",
+        "android_client_info": {
+          "package_name": "com.team.T03"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbTitBmeaK7c1LbAed1LJ2YjKzmzfryi0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

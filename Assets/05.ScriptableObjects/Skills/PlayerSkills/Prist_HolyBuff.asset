@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 379b81a6cc25f3a4d890973b8f467be5, type: 3}
+  m_Name: Prist_HolyBuff
+  m_EditorClassIdentifier: Assembly-CSharp::SkillDataSO
+  skillId: 
+  skillName: "\uBC84\uD504\uB9C8\uBC95"
+  description: "1\uD134\uB3D9\uC548 \uD30C\uD2F0 \uD55C \uBA85\uC774 \uACF5\uACA9\uB825
+    \uBC0F \uCCB4\uB825 25% \uC99D\uAC00\uD558\uB294 \uBC84\uD504\uB97C \uC5BB\uC2B5\uB2C8\uB2E4."
+  iconSprite: {fileID: 21300000, guid: 391bfe509998f054196692bab3825a68, type: 3}
+  targetType: 2
+  effectType: 3
+  power: 0.25
+  cooldown: 2
+  hitCount: 1
+  randomTargetEachHit: 0
+  effectPrefab: {fileID: 7477277642919581427, guid: 42b4d1a042d618b44b67e1cfee3a01d8, type: 3}
+  effectDuration: 0.4
+  statusType: 0
+  statusDuration: 0
+  statusValue: 0

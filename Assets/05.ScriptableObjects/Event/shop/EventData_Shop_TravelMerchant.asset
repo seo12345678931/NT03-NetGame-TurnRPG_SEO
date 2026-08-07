@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8cec16bd03996394a95f5534c852f2ff, type: 3}
+  m_Name: EventData_Shop_TravelMerchant
+  m_EditorClassIdentifier: Assembly-CSharp::EventDataSO
+  eventId: Shop
+  category: 3
+  eventTitle: "\uC5EC\uD589 \uC0C1\uC778"
+  eventDescription: "\"\uB0B4 \uBB3C\uAC74 \uC0AC\uB7EC\uC654\uC18C? \uD568 \uACE8\uB77C\uBCF4\uC1FC\"\n\uCEE4\uB2E4\uB780
+    \uAC00\uBC29\uC744 \uBA58 \uD55C \uC0C1\uC778\uC774 \uD30C\uD2F0\uC6D0\uC744
+    \uBC14\uB77C\uBCF4\uACE0 \uD765\uC815\uC744 \uC2DC\uB3C4\uD569\uB2C8\uB2E4.\n\n\uC5EC\uD589\uC0C1\uC778\uACFC
+    \uAC70\uB798\uD558\uC2DC\uACA0\uC2B5\uB2C8\uAE4C?"
+  backgroundImage: {fileID: 21300000, guid: 27df0a6a6a2d6e34b91025f0b9b7e13a, type: 3}
+  footprintWidth: 1
+  footprintHeight: 1
+  footprintOffset: {x: 0, y: 0}
+  choices:
+  - choiceText: "\uBB3C\uAC74\uC744 \uAD6C\uACBD\uD55C\uB2E4"
+    resultText: "\"\uC88B\uC740 \uAC70\uB798\uC600\uC18C, \uC798 \uAC00\uC2DC\uC624!\"\n\uC0C1\uC778\uC774
+      \uB9CC\uC871\uC2A4\uB7EC\uC6B4 \uBBF8\uC18C\uB85C \uD30C\uD2F0\uC5D0\uAC8C
+      \uC791\uBCC4\uC778\uAC00\uB97C \uB098\uB215\uB2C8\uB2E4."
+    resultType: 23
+    value: 0
+    itemReward: {fileID: 0}
+    itemCount: 0
+    shopData: {fileID: 11400000, guid: f117a7a8574abd14e87decfeb277f736, type: 2}
+    eventBattleEnemies: []
+    eventBattleEnemyIds: []
+    bossData: {fileID: 0}
+    battleSceneName: GameScene
+    battleReturnSceneName: Map
+    nextEventData: {fileID: 0}
+    nextRouteMode: 0
+    nextEventCandidates: []
+    showResultBeforeNextEvent: 0
+    closeEventAfterSelect: 0
+    returnToMapAfterSelect: 1
+  - choiceText: "\uC0C1\uC778\uC5D0\uAC8C \uAE38\uC744 \uBB3B\uB294\uB2E4"
+    resultText: "\"\uAE38\uC744 \uBB3C\uC73C\uB7EC \uC654\uB098? \uADF8\uB7EC\uBA74...\uC5EC\uAE30\uB85C
+      \uAC00\uB294 \uAC8C \uC548\uC804\uD560 \uAC83\uC774\uC624.\"\n\uC0C1\uC778\uC740
+      \uBB3C\uAC74\uAC70\uB798 \uBAA9\uC801\uC774 \uC544\uB2C8\uB77C\uC11C \uC544\uC26C\uC6CC\uD588\uC9C0\uB9CC,
+      \uADF8\uB798\uB3C4 \uB2E4\uC2DC \uB9CC\uB0A0 \uAE30\uD68C\uAC00 \uC788\uC744
+      \uAC83\uC774\uB77C\uB294 \uAE30\uB300\uB85C \uC548\uC804\uD55C \uAE38\uC744
+      \uC54C\uB824\uC8FC\uC5C8\uC2B5\uB2C8\uB2E4. \n\n\uD30C\uD2F0\uC758 \uBC29\uC5B4\uB825\uC774
+      \uC99D\uAC00\uD588\uC2B5\uB2C8\uB2E4. +1"
+    resultType: 10
+    value: 1
+    itemReward: {fileID: 0}
+    itemCount: 0
+    shopData: {fileID: 0}
+    eventBattleEnemies: []
+    eventBattleEnemyIds: []
+    bossData: {fileID: 0}
+    battleSceneName: GameScene
+    battleReturnSceneName: Map
+    nextEventData: {fileID: 0}
+    nextRouteMode: 0
+    nextEventCandidates: []
+    showResultBeforeNextEvent: 0
+    closeEventAfterSelect: 0
+    returnToMapAfterSelect: 1
+  - choiceText: "\uADF8\uB0E5 \uC9C0\uB098\uAC04\uB2E4"
+    resultText: "\"\uBB50\uC57C, \uADF8\uB0E5 \uAC00\uB824\uACE0? \uADF8\uB7FC...\uBB50...\uB2E4\uC74C\uC5D0
+      \uBCFC \uC218 \uC788\uC73C\uBA74 \uC88B\uACA0\uB124.\"\n\uD30C\uD2F0\uC6D0\uC740
+      \uC0C1\uC778\uC744 \uB4A4\uB85C\uD558\uACE0 \uC774\uB9CC \uAE38\uC744 \uB5A0\uB0A9\uB2C8\uB2E4."
+    resultType: 0
+    value: 0
+    itemReward: {fileID: 0}
+    itemCount: 0
+    shopData: {fileID: 0}
+    eventBattleEnemies: []
+    eventBattleEnemyIds: []
+    bossData: {fileID: 0}
+    battleSceneName: GameScene
+    battleReturnSceneName: Map
+    nextEventData: {fileID: 0}
+    nextRouteMode: 0
+    nextEventCandidates: []
+    showResultBeforeNextEvent: 0
+    closeEventAfterSelect: 0
+    returnToMapAfterSelect: 1

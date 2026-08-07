@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7c27697ac13ec9438a4e16632a77ebe, type: 3}
+  m_Name: EnemyAction_EliteOrc_Cleave
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyActionDataSO
+  actionId: elite_orc_cleave
+  actionName: "\uAC00\uB974\uAE30"
+  description: "\uB0A0\uCE74\uB85C\uC6B4 \uB3C4\uB07C\uB85C \uD30C\uD2F0\uC6D0\uC744
+    \uAC70\uCE60\uAC8C \uAC00\uB974\uB294 \uACF5\uACA9\uC785\uB2C8\uB2E4."
+  intentType: 0
+  intentIcon: {fileID: 0}
+  targetType: 0
+  isRangedAction: 0
+  effectType: 0
+  power: 1.2
+  effectPrefab: {fileID: 0}
+  effectDuration: 2
+  weight: 3
+  summonPool: []
+  summonCount: 0
+  chargeTurns: 1
+  chargedAction: {fileID: 0}
+  statusType: 0
+  statusDuration: 0
+  statusValue: 0

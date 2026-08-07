@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8cec16bd03996394a95f5534c852f2ff, type: 3}
+  m_Name: EventData_Treasure_Ruins_MedicineChoice
+  m_EditorClassIdentifier: Assembly-CSharp::EventDataSO
+  eventId: treasure_ruins_medicine_choice
+  category: 3
+  eventTitle: "Z.X \uC8FC\uC0AC\uAE30"
+  eventDescription: "\uC774 \uC8FC\uC0AC\uAE30\uC758 \uAC15\uD55C \uD6A8\uACFC\uB85C
+    \uC778\uD574 \uC628 \uBAB8\uC5D0 \uD0C0\uC624\uB974\uB294 \uB4EF\uD55C \uACE0\uD1B5\uC774
+    \uC9C0\uC18D\uB418\uACE0 \uC788\uC2B5\uB2C8\uB2E4. \uC774 \uACE0\uD1B5\uC73C\uB85C
+    \uC11C\uB458\uB7EC \uD574\uB3C5\uC81C\uB85C \uBCF4\uC774\uB294 \uBCD1\uC744 \uB9C8\uC2DC\uACE0
+    \uC2F6\uC740 \uCDA9\uB3D9\uC774 \uC0DD\uAE30\uC9C0\uB9CC \uC774\uB0B4 \uD6A8\uACFC\uB97C
+    \uB05D\uAE4C\uC9C0 \uBC1B\uC544\uB4E4\uC77C\uC9C0 \uB9DD\uC124\uC784\uC5D0 \uBE60\uC9C0\uACE0
+    \uC788\uC2B5\uB2C8\uB2E4.\n\n\uC5B4\uB5BB\uAC8C \uD558\uC2DC\uACA0\uC2B5\uB2C8\uAE4C? "
+  backgroundImage: {fileID: 21300000, guid: c8572fb5a30c1de4983f71234b7803eb, type: 3}
+  choices:
+  - choiceText: "\uD6A8\uACFC\uB97C \uB05D\uAE4C\uC9C0 \uBC1B\uC544\uB4E4\uC778\uB2E4"
+    resultText: "\uD30C\uD2F0\uC6D0\uC740 \uC774 \uD6A8\uACFC\uB97C \uB05D\uAE4C\uC9C0
+      \uBC1B\uC544\uB4E4\uC774\uB294 \uB05D\uC5D0 \uCD5C\uB300 \uCCB4\uB825\uC774
+      \uC99D\uAC00\uD588\uC2B5\uB2C8\uB2E4. \uB2E4\uB9CC, \uC774 \uD734\uC720\uC99D\uC73C\uB85C
+      \uC778\uD574 \uD604\uC7AC\uCCB4\uB825 \uB610\uD55C \uB611\uAC19\uC774 \uAC10\uC18C\uD588\uC2B5\uB2C8\uB2E4.\n\n\uCD5C\uB300\uCCB4\uB825
+      +8\n\uCCB4\uB825 -8"
+    resultType: 17
+    value: 8
+    itemReward: {fileID: 0}
+    itemCount: 1
+    nextEventData: {fileID: 0}
+    showResultBeforeNextEvent: 0
+    closeEventAfterSelect: 0
+    returnToMapAfterSelect: 1
+  - choiceText: "\uBC14\uB85C \uD574\uB3C5\uD55C\uB2E4"
+    resultText: "\uC774 \uC808\uBC15\uD55C \uC2EC\uC815\uC73C\uB85C \uC11C\uB458\uB7EC
+      \uD574\uB3C5\uC81C\uB97C \uB9C8\uC2DC\uC790 \uBC29\uAE08 \uACE0\uD1B5\uC774
+      \uC2F9 \uC0AC\uB77C\uC84C\uC2B5\uB2C8\uB2E4. \uC774 \uBD88\uACBD\uC2A4\uB7EC\uC6B4
+      \uC57D\uBB3C\uC744 \uAC77\uC5B4\uCC28 \uBC84\uB9AC\uACE0 \uC11C\uB458\uB7EC
+      \uC720\uC801\uC744 \uB5A0\uB0A9\uB2C8\uB2E4.\n\n\uD30C\uD2F0\uAC00 \uD68C\uBCF5\uB418\uC5C8\uC2B5\uB2C8\uB2E4.
+      +8"
+    resultType: 1
+    value: 8
+    itemReward: {fileID: 0}
+    itemCount: 1
+    nextEventData: {fileID: 0}
+    showResultBeforeNextEvent: 0
+    closeEventAfterSelect: 0
+    returnToMapAfterSelect: 1

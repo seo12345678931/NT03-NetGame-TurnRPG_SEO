@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8cec16bd03996394a95f5534c852f2ff, type: 3}
+  m_Name: EventData_Treasure_Ruins_Start
+  m_EditorClassIdentifier: Assembly-CSharp::EventDataSO
+  eventId: treasure_ruins_start
+  category: 3
+  eventTitle: "\uACE0\uB300 \uC720\uC801"
+  eventDescription: "\uBB34\uB108\uC9C4 \uBCBD \uB108\uBA38\uC5D0 \uC624\uB798\uB41C
+    \uC720\uC801\uC758 \uC785\uAD6C\uAC00 \uBCF4\uC785\uB2C8\uB2E4. \uB0B4\uBD80\uC5D0\uB294
+    \uC5B4\uB5BB\uAC8C \uAD6C\uC131\uB418\uC5B4 \uC788\uB294 \uC9C0 \uBAA8\uB974\uC9C0\uB9CC,
+    \uD0D0\uD5D8\uD574 \uBCFC \uAC00\uCE58\uB294 \uC788\uC744 \uAC83 \uAC19\uC2B5\uB2C8\uB2E4.\n\n\uD55C
+    \uBC88 \uC0B4\uD3B4\uBCF4\uC2DC\uACA0\uC2B5\uB2C8\uAE4C? "
+  backgroundImage: {fileID: 21300000, guid: b284806721f31a642943207f296bfdf9, type: 3}
+  choices:
+  - choiceText: "\uC720\uC801 \uC548\uC73C\uB85C \uB4E4\uC5B4\uAC04\uB2E4"
+    resultText: "\uD30C\uD2F0\uC6D0\uC740 \uC720\uC801\uC744 \uD0D0\uD5D8\uD558\uAE30\uB85C
+      \uACB0\uC815\uB0AC\uC73C\uBA70 \uC870\uC2EC\uC2A4\uB7FD\uAC8C \uC720\uC801
+      \uC548\uC73C\uB85C \uB4E4\uC5B4\uAC11\uB2C8\uB2E4."
+    resultType: 0
+    value: 0
+    itemReward: {fileID: 0}
+    itemCount: 1
+    nextEventData: {fileID: 11400000, guid: 6aa21b2f4694b224791a4e0111c6cb63, type: 2}
+    showResultBeforeNextEvent: 1
+    closeEventAfterSelect: 0
+    returnToMapAfterSelect: 0
+  - choiceText: "\uC785\uAD6C \uC8FC\uBCC0\uB9CC \uC870\uC0AC\uD55C\uB2E4"
+    resultText: "\uC785\uAD6C \uC8FC\uBCC0\uC5D0 \uB193\uC778 \uC624\uD06C\uD1B5\uACFC
+      \uC791\uC740 \uC0C1\uC790\uB97C \uAEBC\uB0B4\uBCF4\uB2E4\uAC00 \uB9C8\uCE68\uB0B4
+      \uC2DD\uB7C9\uC744 \uBC1C\uACAC\uD588\uC2B5\uB2C8\uB2E4. \n\n\uD30C\uD2F0\uAC00
+      \uD68C\uBCF5\uB418\uC5C8\uC2B5\uB2C8\uB2E4. +8"
+    resultType: 1
+    value: 8
+    itemReward: {fileID: 0}
+    itemCount: 1
+    nextEventData: {fileID: 0}
+    showResultBeforeNextEvent: 0
+    closeEventAfterSelect: 0
+    returnToMapAfterSelect: 1
+  - choiceText: "\uBB34\uB108\uC9C0\uAE30 \uC804\uC5D0 \uB5A0\uB09C\uB2E4"
+    resultText: "\uC720\uC801\uC744 \uD0D0\uD5D8\uD558\uAE30\uC5D0\uB294 \uB2F9\uC7A5\uC774\uB77C\uB3C4
+      \uBB34\uB108\uC9C8 \uAC83 \uAC19\uC774 \uC0DD\uACA8, \uD30C\uD2F0\uC6D0\uC740
+      \uC774 \uC704\uD5D8\uD55C \uACF3\uC744 \uD53C\uD558\uACE0 \uAE38\uC744 \uB5A0\uB0AC\uC2B5\uB2C8\uB2E4."
+    resultType: 0
+    value: 0
+    itemReward: {fileID: 0}
+    itemCount: 1
+    nextEventData: {fileID: 0}
+    showResultBeforeNextEvent: 0
+    closeEventAfterSelect: 0
+    returnToMapAfterSelect: 1

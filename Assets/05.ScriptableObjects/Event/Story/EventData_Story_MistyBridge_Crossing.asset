@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8cec16bd03996394a95f5534c852f2ff, type: 3}
+  m_Name: EventData_Story_MistyBridge_Crossing
+  m_EditorClassIdentifier: Assembly-CSharp::EventDataSO
+  eventId: story_misty_bridge_crossing
+  category: 0
+  eventTitle: "\uBB34\uB108\uC9C0\uB294 \uC911\uC2EC\uBD80"
+  eventDescription: "\uB2E4\uB9AC\uC758 \uC911\uAC04\uC5D0 \uB3C4\uCC29\uD558\uC790
+    \uAE08\uC774 \uAC04 \uC11D\uD310\uC774 \uC810\uC810 \uAE68\uC838 \uBB34\uB108\uC9C0\uAE30
+    \uC9C1\uC804\uC785\uB2C8\uB2E4. \uB2E4\uC2DC \uB3CC\uC544\uAC00\uAE30\uC5D4 \uC774\uBBF8
+    \uB2A6\uC5C8\uC73C\uBA70 \uBB34\uC2A8 \uC218\uB97C \uC368\uC11C\uB77C\uB3C4 \uD1B5\uACFC\uD574\uC57C
+    \uD558\uB294 \uC0C1\uD669\uC5D0 \uCC98\uD588\uC2B5\uB2C8\uB2E4.\n\n\uC5B4\uB5A4
+    \uC218\uB2E8\uC744 \uACB0\uC815\uD558\uC2DC\uACA0\uC2B5\uB2C8\uAE4C?"
+  backgroundImage: {fileID: 21300000, guid: 3ac190bfecd8645418adacf3fdab0732, type: 3}
+  footprintWidth: 1
+  footprintHeight: 1
+  footprintOffset: {x: 0, y: 0}
+  choices:
+  - choiceText: "\uC11C\uB85C \uBD99\uC7A1\uACE0 \uAC74\uB10C\uB2E4"
+    resultText: "\uD30C\uD2F0\uB294 \uC11C\uB85C\uB97C \uBD99\uC7A1\uACE0 \uB9C8\uC9C0\uB9C9
+      \uC11D\uD310\uC744 \uB118\uC5B4\uC12D\uB2C8\uB2E4. \uC704\uD5D8\uD55C \uC21C\uAC04\uC744
+      \uB118\uAE34 \uB355\uBD84\uC5D0 \uC6C0\uC9C1\uC784\uC774 \uD55C\uACB0 \uBE68\uB77C\uC84C\uC2B5\uB2C8\uB2E4.
+      \n\n\uD30C\uD2F0\uC758 \uC18D\uB3C4\uAC00 \uC99D\uAC00\uD588\uC2B5\uB2C8\uB2E4.
+      +1"
+    resultType: 12
+    value: 1
+    itemReward: {fileID: 0}
+    itemCount: 1
+    shopData: {fileID: 0}
+    eventBattleEnemies: []
+    eventBattleEnemyIds: []
+    bossData: {fileID: 0}
+    battleSceneName: GameScene
+    battleReturnSceneName: Map
+    nextEventData: {fileID: 0}
+    nextRouteMode: 0
+    nextEventCandidates: []
+    showResultBeforeNextEvent: 0
+    closeEventAfterSelect: 0
+    returnToMapAfterSelect: 1
+  - choiceText: "\uBC29\uD328\uC640 \uC9D0\uC73C\uB85C \uBC1C\uD310\uC744 \uACE0\uC815\uD55C\uB2E4"
+    resultText: "\uC7A5\uBE44 \uC77C\uBD80\uB97C \uD76C\uC0DD\uD574 \uBC1C\uD310\uC744
+      \uACE0\uC815\uD588\uC2B5\uB2C8\uB2E4. \uBAA8\uB450 \uBB34\uC0AC\uD788 \uAC74\uB11C\uACE0,
+      \uBC29\uC5B4 \uC790\uC138\uB97C \uB2E4\uC2DC \uC810\uAC80\uD588\uC2B5\uB2C8\uB2E4.
+      \n\n\uD30C\uD2F0\uC758 \uBC29\uC5B4\uB825\uC774 \uC99D\uAC00\uD588\uC2B5\uB2C8\uB2E4.
+      +1"
+    resultType: 10
+    value: 1
+    itemReward: {fileID: 0}
+    itemCount: 1
+    shopData: {fileID: 0}
+    eventBattleEnemies: []
+    eventBattleEnemyIds: []
+    bossData: {fileID: 0}
+    battleSceneName: GameScene
+    battleReturnSceneName: Map
+    nextEventData: {fileID: 0}
+    nextRouteMode: 0
+    nextEventCandidates: []
+    showResultBeforeNextEvent: 0
+    closeEventAfterSelect: 0
+    returnToMapAfterSelect: 1

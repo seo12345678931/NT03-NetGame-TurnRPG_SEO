@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6730ce4fdd1d5c24194b0484f617dab0, type: 3}
+  m_Name: ShopData_BattleTrader
+  m_EditorClassIdentifier: Assembly-CSharp::ShopDataSO
+  shopId: shop_battle_trader
+  shopName: "\uC804\uD22C \uBCF4\uAE09\uC0C1"
+  description: "\uC804\uD22C \uC9C1\uC804\uC5D0 \uC720\uC6A9\uD55C \uD22C\uCC99\uBB3C\uACFC \uBCF4\uC870 \uC18C\uBAA8\uD488\uC744 \uD310\uB9E4\uD558\uB294 \uC0C1\uC810."
+  shopItems:
+  - {fileID: 11400000, guid: d002c0533a1045099a69bb6933dca202, type: 2}
+  - {fileID: 11400000, guid: d003c25a511f4c26aa4a98fd3b2ad203, type: 2}
+  - {fileID: 11400000, guid: d004fb67a0b946798a771d5cc6ed6204, type: 2}
+  - {fileID: 11400000, guid: 246a106d651adf14387ddb205b524b5a, type: 2}
+  - {fileID: 11400000, guid: c0eb0154bfb14c278436d0415650d041, type: 2}
+  - {fileID: 11400000, guid: 08582ca0f3234285b3e1b8177644f561, type: 2}
+  - {fileID: 11400000, guid: fbe1c6ca32374823a19a98df43685acb, type: 2}
+  - {fileID: 11400000, guid: 38ade07119654559b8ff4895bed9d607, type: 2}

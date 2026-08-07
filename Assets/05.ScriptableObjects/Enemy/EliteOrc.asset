@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e198dc81e9c41f48afd10aa45766e7a, type: 3}
+  m_Name: EliteOrc
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyDataSO
+  enemyId: 
+  enemyName: "\uC815\uC608 \uC624\uD06C"
+  description: 
+  enemyType: 0
+  portraitSprite: {fileID: 1771260674, guid: 4ad91cdce186b4f9f8893e90211bb6c6, type: 3}
+  battleIdleSprite: {fileID: 0}
+  battleAttackSprite: {fileID: 0}
+  battleHitSprite: {fileID: 0}
+  enemyIconSprite: {fileID: 21300000, guid: fc05c39c302c59a458beb54caf1ba9bc, type: 3}
+  maxHp: 120
+  attackPower: 30
+  defensePower: 12
+  speed: 15
+  rewardPool: {fileID: 0}
+  goldDropAmount: 100
+  actions:
+  - {fileID: 11400000, guid: 488ef8c75aa8c0a4685fcf899ac43ff3, type: 2}
+  - {fileID: 11400000, guid: 6b1c7775e67978e4e8acbb35d70641a2, type: 2}

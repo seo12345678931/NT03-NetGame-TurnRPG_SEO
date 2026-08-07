@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8cec16bd03996394a95f5534c852f2ff, type: 3}
+  m_Name: EventData_Story_MistyBridge_OldWarning
+  m_EditorClassIdentifier: Assembly-CSharp::EventDataSO
+  eventId: story_misty_bridge_old_warning
+  category: 0
+  eventTitle: "\uC624\uB798\uB41C \uD45C\uC9C0\uD310"
+  eventDescription: "\uC774 \uC6C5\uC7A5\uD55C \uB098\uBB34 \uD45C\uC9C0\uD310\uC740
+    '\uACC4\uACE1\uC758 \uBC14\uB78C\uC744 \uC77D\uB294 \uBC95'\uC774\uB77C\uB294
+    \uC81C\uBAA9\uC5D0 \uC5EC\uB7EC \uB0B4\uC6A9\uC774 \uC801\uD600 \uC788\uC2B5\uB2C8\uB2E4.
+    \uC6CC\uB099 \uC624\uB798\uB418\uACE0 \uBC29\uCE58\uB418\uC5B4\uC11C \uACF3\uACF3\uC5D0
+    \uC774\uB07C\uAC00 \uAE30\uC5EC\uC788\uACE0 \uAE00\uC740 \uD76C\uBBF8\uD574\uC84C\uC2B5\uB2C8\uB2E4.
+    \uADF8\uB798\uB3C4, \uC6CC\uB099 \uC720\uC6A9\uD574\uBCF4\uC5EC\uC11C \uD55C
+    \uBC88 \uC77D\uC5B4\uBCFC \uAC00\uCE58\uB294 \uC788\uC2B5\uB2C8\uB2E4."
+  backgroundImage: {fileID: 21300000, guid: 98fe0d5e3f1c9294cab480e7ea70061e, type: 3}
+  footprintWidth: 1
+  footprintHeight: 1
+  footprintOffset: {x: 0, y: 0}
+  choices:
+  - choiceText: "\uAE00\uC744 \uC678\uC6B0\uACE0 \uAE38\uC744 \uB098\uC120\uB2E4"
+    resultText: "\uC774\uAC78\uB85C \uAE38\uC744 \uC77D\uB294 \uAC10\uAC01\uC774
+      \uB298\uC5B4\uB098 \uB3CC\uC544\uAC00\uB294 \uAE38 \uB610\uD55C \uAE08\uBC29
+      \uC678\uC6B0\uB294\uB370 \uB3C4\uC6C0\uC774 \uB420\uAC81\uB2C8\uB2E4.\n\n\uD30C\uD2F0\uC758
+      \uC18D\uB3C4\uAC00 \uC99D\uAC00\uD588\uC2B5\uB2C8\uB2E4. +1"
+    resultType: 12
+    value: 1
+    itemReward: {fileID: 0}
+    itemCount: 1
+    shopData: {fileID: 0}
+    eventBattleEnemies: []
+    eventBattleEnemyIds: []
+    battleSceneName: GameScene
+    battleReturnSceneName: Map
+    nextEventData: {fileID: 0}
+    nextRouteMode: 0
+    nextEventCandidates: []
+    showResultBeforeNextEvent: 0
+    closeEventAfterSelect: 0
+    returnToMapAfterSelect: 1

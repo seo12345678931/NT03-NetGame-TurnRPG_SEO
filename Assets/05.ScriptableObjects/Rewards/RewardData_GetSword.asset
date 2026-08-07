@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff94e29379086594e834cd0a523992ab, type: 3}
+  m_Name: RewardData_GetSword
+  m_EditorClassIdentifier: Assembly-CSharp::RewardDataSO
+  rewardId: reward_get_sword
+  rewardName: "\uC77C\uBC18 \uAC80"
+  description: "\uC77C\uBC18 \uAC80 1\uAC1C\uB97C \uD68D\uB4DD\uD569\uB2C8\uB2E4.\n\n\uCC29\uC6A9\uC790\uC758
+    \uACF5\uACA9\uB825\uC744 5 \uC99D\uAC00\uC2DC\uD0B5\uB2C8\uB2E4. \uAC15\uD654\uD560\uC218\uB85D
+    \uACF5\uACA9\uB825\uC774 \uB354 \uC99D\uAC00\uD569\uB2C8\uB2E4. (\uCD5C\uB300
+    5)"
+  iconSprite: {fileID: 21300000, guid: 28cab715ab1f243f5bc8ac56b11d29b3, type: 3}
+  rewardType: 6
+  targetType: 0
+  value: 1
+  targetRole: 0
+  targetSkill: {fileID: 0}
+  itemReward: {fileID: 11400000, guid: c65cb095c532184489b25f1e156e24ff, type: 2}
+  itemCount: 1

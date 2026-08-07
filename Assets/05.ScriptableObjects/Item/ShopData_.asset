@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6730ce4fdd1d5c24194b0484f617dab0, type: 3}
+  m_Name: ShopData_
+  m_EditorClassIdentifier: Assembly-CSharp::ShopDataSO
+  shopId: 1
+  shopName: "\uC0C1\uC810\uBAA9\uB85D"
+  description: "\uC18C\uBAA8\uD488 \uBC0F \uC7A5\uBE44\uB97C \uD314\uACE0 \uC788\uC2B5\uB2C8\uB2E4."
+  shopItems:
+  - {fileID: 11400000, guid: 58cad3758260c45448c47ad50ebbd3c9, type: 2}
+  - {fileID: 11400000, guid: 246a106d651adf14387ddb205b524b5a, type: 2}
+  - {fileID: 11400000, guid: d001e7c189604d698b58a0f98299b201, type: 2}
+  - {fileID: 11400000, guid: d002c0533a1045099a69bb6933dca202, type: 2}
+  - {fileID: 11400000, guid: d003c25a511f4c26aa4a98fd3b2ad203, type: 2}
+  - {fileID: 11400000, guid: d004fb67a0b946798a771d5cc6ed6204, type: 2}
+  - {fileID: 11400000, guid: d005c65e71ac444eb4e2e1bf2e504205, type: 2}

@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 358117bd94c75eb46889e92483b28c7c, type: 3}
+  m_Name: EventDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::EventDatabaseSO
+  events:
+  - {fileID: 11400000, guid: 377f5f3e7f9c1be4b84083896b28d748, type: 2}
+  - {fileID: 11400000, guid: 62f5026cff9b6f34bbe7e8dc53b469cd, type: 2}
+  - {fileID: 11400000, guid: 75d94c1a51035df4ca81b0723512e0f6, type: 2}
+  - {fileID: 11400000, guid: 0da7c562ffcbcea49a4dabd44ecf1aa8, type: 2}
+  - {fileID: 11400000, guid: 359dcd40fcff34c42aad9311fdeaa04f, type: 2}
+  - {fileID: 11400000, guid: 8db92545e6665924f88b127b952ff6c8, type: 2}
+  - {fileID: 11400000, guid: a001c74f5e674f3eb4a820822cc72a01, type: 2}
+  - {fileID: 11400000, guid: b001dc5e65dd48f6b51442e40dd25a30, type: 2}
+  - {fileID: 11400000, guid: f80a68988065b4f48aa788555116efe1, type: 2}
+  - {fileID: 11400000, guid: 62962aa427b344e1b9ac12cb76a48ded, type: 2}
+  - {fileID: 11400000, guid: 8f3c776d162c476299d604fd0243deae, type: 2}
+  - {fileID: 11400000, guid: e6fe45f951b84cf5872606507d6628be, type: 2}
+  - {fileID: 11400000, guid: 71506d5a7e204e77b77071ccfd8e2546, type: 2}
+  - {fileID: 11400000, guid: 3c21f61ee5bd4c9dab450a4261d86ae2, type: 2}
+  - {fileID: 11400000, guid: a7f5e29ed23b420e87f115b56b91277f, type: 2}

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e198dc81e9c41f48afd10aa45766e7a, type: 3}
+  m_Name: ArmoredOrc
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyDataSO
+  enemyId: 
+  enemyName: "\uC624\uD06C \uBCD1\uC0AC"
+  description: 
+  enemyType: 0
+  portraitSprite: {fileID: -487871278, guid: b4e694f1c731b41b9a139ec29425cf36, type: 3}
+  battleIdleSprite: {fileID: 0}
+  battleAttackSprite: {fileID: 0}
+  battleHitSprite: {fileID: 0}
+  enemyIconSprite: {fileID: 21300000, guid: dfc2e12bca3d8fd42926ddf75fa60d7e, type: 3}
+  maxHp: 60
+  attackPower: 25
+  defensePower: 10
+  speed: 12
+  rewardPool: {fileID: 0}
+  goldDropAmount: 60
+  actions:
+  - {fileID: 11400000, guid: 288897a78420c7f46b2fd8505d959d6b, type: 2}
+  - {fileID: 11400000, guid: ef98caf7e7541904f8233993a1e39b60, type: 2}
